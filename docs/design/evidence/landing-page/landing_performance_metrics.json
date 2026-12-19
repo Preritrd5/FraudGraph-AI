@@ -1,5 +1,5 @@
 {
-  "measured_at_utc": "2026-12-17T12:45:01.585Z",
+  "measured_at_utc": "2026-12-19T16:24:17.201Z",
   "navbar_light_hero": {
     "height": 72,
     "radius": "3.35544e+07px",
@@ -14,12 +14,12 @@
     "cta_radius": "3.35544e+07px"
   },
   "performance": {
-    "fcp_ms": 1368,
-    "lcp_ms": 3880,
+    "fcp_ms": 216,
+    "lcp_ms": 5208,
     "cls": 0,
-    "dom_content_loaded_ms": 82,
-    "load_ms": 305,
-    "ttfb_ms": 19,
+    "dom_content_loaded_ms": 63,
+    "load_ms": 266,
+    "ttfb_ms": 15,
     "light_body_bg": "rgb(244, 243, 248)",
     "hero_h1_font_size": "68px"
   },
