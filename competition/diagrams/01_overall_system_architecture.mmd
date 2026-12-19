@@ -1,0 +1,33 @@
+flowchart TB
+  subgraph Client["Next.js 16.5.1 Frontend (TypeScript + Tailwind CSS)"]
+    UI["7 Primary Investigation Pages + Settings + Auth"]
+    Viz2D["Cytoscape.js 2D Forensic Renderer"]
+    Viz3D["Three.js / React Force Graph 3D WebGL"]
+    Plotly["Plotly Interactive Analytics & XAI Charts"]
+  end
+
+  subgraph AuthLayer["Supabase Cloud Security & Persistence (pg17.12)"]
+    SupaAuth["Supabase Auth (ES256 JWKS + SSR Cookies)"]
+    SupaPG["Supabase PostgreSQL (25 Tables + 100% RLS)"]
+    SupaStore["Private Storage (datasets, models, evidence, reports)"]
+    SupaRT["Supabase Realtime (10 Selective WAL Tables)"]
+  end
+
+  subgraph Backend["Python 3.13 FastAPI Backend (uvicorn)"]
+    JWT["ES256 JWKS Verifier & Rate Limiter"]
+    APIs["REST APIs (/analytics, /transactions, /graph, /alerts, /cases, /ml)"]
+    ML["Scikit-learn One-Class SVM / IF / LOF Registry (SHA-256)"]
+    NX["NetworkX MultiDiGraph + Louvain Communities (asyncio.to_thread)"]
+    XAI["3-Layer XAI Engine (Z-Score, Perturbation, Causal Graph, KernelSHAP)"]
+    PDF["ReportLab Investigation PDF Builder"]
+    Replay["ReplayEngineManager & Background Job Workers"]
+  end
+
+  UI -->|"Bearer JWT + CORS"| APIs
+  UI <-->|"SSR Session & Login"| SupaAuth
+  UI <-->|"Authorized WAL Events"| SupaRT
+  Viz2D & Viz3D <-->|"Shared Canonical Graph DTO"| APIs
+  APIs --> JWT --> SupaPG
+  APIs --> ML & NX & XAI & PDF & Replay
+  ML & PDF <-->|"Signed URLs / Checksummed Artifacts"| SupaStore
+  Replay & XAI --> SupaPG

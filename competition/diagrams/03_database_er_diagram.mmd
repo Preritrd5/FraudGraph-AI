@@ -1,0 +1,22 @@
+erDiagram
+  user_profiles ||--|| user_preferences : configures
+  user_profiles ||--o{ datasets : uploads
+  datasets ||--o{ accounts : contains
+  datasets ||--o{ transactions : records
+  datasets ||--o{ ml_experiments : evaluates
+  ml_experiments ||--|| ml_models : produces
+  ml_models ||--o{ ml_evaluations : benchmarks
+  transactions ||--o{ predictions : scored_by
+  ml_models ||--o{ predictions : generates
+  predictions ||--o| prediction_explanations : explained_by
+  transactions ||--o{ alerts : triggers
+  accounts ||--o{ alerts : flagged_for
+  alerts ||--o{ human_reviews : verified_by
+  investigation_cases ||--o{ case_linked_accounts : links
+  investigation_cases ||--o{ case_linked_transactions : links
+  investigation_cases ||--o{ case_linked_alerts : links
+  investigation_cases ||--o{ case_evidence : attaches
+  investigation_cases ||--o{ case_notes : documents
+  case_notes ||--o{ case_note_revisions : versions
+  investigation_cases ||--o{ case_history_events : audits
+  investigation_cases ||--o{ investigation_reports : exports

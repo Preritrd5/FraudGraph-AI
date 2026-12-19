@@ -1,0 +1,6 @@
+flowchart LR
+  User["Analyst Browser (HTTPS)"] --> Vercel["Vercel Pro ($20/mo) — Next.js 16 Frontend"]
+  Vercel -->|"HTTPS / REST + Bearer JWT"| Render["Render Standard/Pro ($25–$85/mo, >=2–4GB RAM, ap-southeast-2) — FastAPI + NetworkX"]
+  Render <-->|"IPv4 Pooler (Same Region <10ms RTT)"| Supa["Supabase Pro ($25/mo) — PostgreSQL + Auth + Storage + Realtime"]
+  Render -->|"Async Background Workers"| Worker["Render Worker / ThreadPool — ML Training, KernelSHAP, Replay & PDF"]
+  Note["Note: Production deployment is explicitly POSTPONED in Phase 10."]

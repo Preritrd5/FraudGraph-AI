@@ -1,0 +1,11 @@
+flowchart LR
+  Raw["IBM AML HI-Small CSV (5,078,345 rows)"] --> PosMap["Positional Schema Validation + (tx_timestamp, row_idx) Sort"]
+  PosMap --> Split["Chronological 60% / 20% / 20% Split (Train / Val / Test)"]
+  Split -->|"Train Only (Normal Rows)"| FX["Train-Only FX Median Normalization + RobustScaler / OneHot"]
+  Split -->|"Causal Order < t"| Beh["Tier 2 Causal Behavioural Profiler"]
+  Beh -->|"Non-Self-Loop Historical Edges"| GraphF["Tier 3 NetworkX Graph Features (Degree, Reciprocity, Community)"]
+  FX & Beh & GraphF --> OCSVM["One-Class SVM (RBF, N<=25k Normal Budget) + IF / LOF Benchmarks"]
+  OCSVM --> Thresh["Validation Quantile Thresholds (Val 1% / 5% FPR, Never Test-Tuned)"]
+  Thresh --> Eval["Untouched Holdout Eval (AP, ROC-AUC, P@K, Bootstrap CI)"]
+  OCSVM --> Bundle["SHA-256 Versioned .joblib Bundle -> Supabase Storage"]
+  Bundle --> LiveXAI["3-Layer XAI: Statistical Z-Score + OCSVM Sensitivity + Causal 1-Hop Graph + On-Demand KernelSHAP"]

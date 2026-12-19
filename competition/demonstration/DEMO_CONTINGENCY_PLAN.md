@@ -1,0 +1,8 @@
+# FraudGraph AI — Live Demonstration Contingency Plan
+
+| Potential Failure Scenario | Early Indicator | Immediate Mitigation During Presentation | Fallback Asset Available |
+|---|---|---|---|
+| **Remote Internet / Supabase Outage** | FastAPI `/health/ready` reports `database_status: degraded` or DNS `gaierror` on `pooler.supabase.com` | Show cached Graph Exploration / Dashboard state if already warm, switch cleanly to the verified pre-recorded session while walking judges through offline-auditable codebase & JSON artifacts | [fraudgraph_verified_demo.webm](file:///C:/Users/Ananya/FraudGraph-AI/competition/demonstration/verified-demo-recording/fraudgraph_verified_demo.webm) + `competition/screenshots/*.png` + `phase9_scientific_audit.json` |
+| **Judge Projector / VM Lacks Hardware WebGL2** | `Graph3DRenderer` triggers fallback alert banner or low FPS | App automatically switches to **2D Forensic Cytoscape** mode (`60 FPS` canvas) and **Table View** cleanly without losing selection or filters | Explain `FR-C19` auto-fallback live as a deliberate reliability feature |
+| **On-Demand KernelSHAP Slow During Live QA** | SHAP request exceeds `>2s` over live traffic | Instant Layer 1 Statistical + Layer 2 Sensitivity Perturbation render in `<1.6s` immediately; cached `prediction_explanations` load without blocking UI | Show pre-benchmarked SHAP timings (`110–850 ms`) documented in ML Lab |
+| **Port `3000`/`8000` Conflict on Demo Machine** | Browser fails to reach localhost | Launch clean build using verified commands or present exported 16:9 `FraudGraph_AI_Presentation.pdf` + embedded screenshots & `.webm` demo playback | [FraudGraph_AI_Presentation.pdf](file:///C:/Users/Ananya/FraudGraph-AI/competition/presentation/FraudGraph_AI_Presentation.pdf) |

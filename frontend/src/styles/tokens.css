@@ -1,0 +1,216 @@
+/* FraudGraph AI — Authoritative Dual-Theme & Pixel-Precise Design System
+ * Light Theme: Soft Grey & Violet (#F4F3F8 / #FFFFFF / #7656B5 / #302D3B) [Default Fallback]
+ * Dark Theme: Charcoal & Amber (#141414 / #242424 / #EAB308 / #F5F5F5)
+ * Note: Database keys "arctic" (light) and "obsidian" (dark) preserve PostgreSQL constraints.
+ */
+
+:root {
+  /* Palette Foundations */
+  --light-soft-grey: #f4f3f8;
+  --light-white: #ffffff;
+  --light-violet: #7656b5;
+  --light-deep-plum: #302d3b;
+
+  --dark-charcoal: #141414;
+  --dark-graphite: #242424;
+  --dark-amber: #eab308;
+  --dark-soft-white: #f5f5f5;
+
+  /* Centralized 4px Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Mandatory Global Layout Dimensions */
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 68px;
+  --header-height: 72px;
+  --nav-item-height: 44px;
+  --nav-icon-size: 19px;
+  --page-padding-mobile: 16px;
+  --page-padding-tablet: 24px;
+  --page-padding-desktop: 32px;
+  --btn-height-sm: 36px;
+  --btn-height-md: 42px;
+  --btn-height-lg: 44px;
+  --input-height: 44px;
+  --table-header-height: 46px;
+  --table-row-height: 52px;
+
+  /* Standardized Radii Hierarchy */
+  --radius-button: 8px;
+  --radius-control: 8px;
+  --radius-medium: 10px;
+  --radius-card: 12px;
+  --radius-dialog: 12px;
+  --radius-full: 9999px;
+
+  /* Semantic z-index Layering */
+  --z-base: 0;
+  --z-sidebar: 10;
+  --z-header: 40;
+  --z-drawer: 50;
+  --z-modal-backdrop: 100;
+  --z-modal: 110;
+  --z-toast: 200;
+
+  --motion-micro: 120ms;
+  --motion-standard: 200ms;
+  --motion-page: 220ms;
+  --motion-panel: 280ms;
+}
+
+/* LIGHT THEME — Soft Grey & Violet (Recommended Initial Fallback) */
+:root,
+[data-theme="light"],
+[data-theme="arctic"] {
+  color-scheme: light;
+  --bg-app: #f4f3f8;
+  --bg-sidebar: #ffffff;
+  --bg-header: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-secondary: #f8f7fb;
+  --bg-elevated: #ffffff;
+  --bg-selected: #eee8f8;
+  --bg-overlay: rgba(48, 45, 59, 0.42);
+  --skeleton-bg: #eae6f0;
+  --skeleton-highlight: #f8f7fb;
+  --spinner-track: #e3dfeb;
+  --tooltip-bg: #302d3b;
+  --tooltip-fg: #ffffff;
+
+  --component-border-color: #8b8498;
+  --component-border-width: 1.75px;
+  --border-primary: var(--component-border-color);
+  --border-subtle: #edeaf4;
+  --border-canvas: var(--component-border-color);
+  --border-interactive: var(--component-border-color);
+
+  --text-primary: #302d3b;
+  --text-secondary: #5e566b;
+  --text-muted: #71697f;
+
+  --accent-primary: #7656b5;
+  --accent-primary-hover: #6545a4;
+  --accent-primary-active: #59398f;
+  --accent-primary-fg: #ffffff;
+  --accent-primary-text: #59398f;
+  --accent-secondary: #ffffff;
+  --accent-secondary-text: #5e566b;
+
+  --nav-active-bg: var(--bg-selected);
+  --nav-active-fg: #59398f;
+  --nav-active-indicator: #7656b5;
+  --nav-hover-bg: #f4f3f8;
+  --disabled-bg: #eae6f0;
+  --disabled-fg: #71697f;
+
+  /* Distinct Semantic Risk System (Light) */
+  --status-positive: #166534;
+  --status-positive-bg: rgba(22, 101, 52, 0.09);
+  --status-warning: #92400e;
+  --status-warning-bg: rgba(146, 64, 14, 0.1);
+  --status-high: #c2410c;
+  --status-high-bg: rgba(194, 65, 12, 0.1);
+  --status-danger: #b91c1c;
+  --status-danger-bg: rgba(185, 28, 28, 0.1);
+  --status-info: #1d4ed8;
+  --status-info-bg: rgba(29, 78, 216, 0.09);
+  --status-unknown: #71697f;
+  --status-unknown-bg: rgba(113, 105, 127, 0.1);
+
+  --chart-primary: #7656b5;
+  --chart-grid: #e9e5f0;
+  --graph-canvas: #f4f3f8;
+  --graph-node: #7656b5;
+  --graph-edge: #9b8cb8;
+  --graph-selected: #59398f;
+  --focus-ring: #7656b5;
+  --shadow-elevated: 0 8px 20px -10px rgba(48, 45, 59, 0.12);
+}
+
+/* DARK THEME — Charcoal & Amber */
+.dark,
+[data-theme="dark"],
+[data-theme="obsidian"] {
+  color-scheme: dark;
+  --bg-app: #141414;
+  --bg-sidebar: #1c1c1c;
+  --bg-header: #242424;
+  --bg-surface: #242424;
+  --bg-secondary: #202020;
+  --bg-elevated: #2e2e2e;
+  --bg-selected: #3b3219;
+  --bg-overlay: rgba(10, 10, 10, 0.78);
+  --skeleton-bg: #353535;
+  --skeleton-highlight: #494949;
+  --spinner-track: #3a3a3a;
+  --tooltip-bg: #303030;
+  --tooltip-fg: #f5f5f5;
+
+  --component-border-color: #363636;
+  --component-border-width: 1px;
+  --border-primary: #363636;
+  --border-subtle: #2a2a2a;
+  --border-canvas: #2a2a2a;
+  --border-interactive: #737373;
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #d4d4d4;
+  --text-muted: #a3a3a3;
+
+  --accent-primary: #eab308;
+  --accent-primary-hover: #facc15;
+  --accent-primary-active: #ca8a04;
+  --accent-primary-fg: #141414;
+  --accent-primary-text: #facc15;
+  --accent-secondary: #2e2e2e;
+  --accent-secondary-text: #d4d4d4;
+
+  --nav-active-bg: var(--bg-selected);
+  --nav-active-fg: #facc15;
+  --nav-active-indicator: #eab308;
+  --nav-hover-bg: #262626;
+  --disabled-bg: #2a2a2a;
+  --disabled-fg: #a3a3a3;
+
+  /* Distinct Semantic Risk System (Dark — cleanly separated from Brand Amber) */
+  --status-positive: #86efac;
+  --status-positive-bg: rgba(134, 239, 172, 0.13);
+  --status-warning: #fdba74;
+  --status-warning-bg: rgba(253, 186, 116, 0.14);
+  --status-high: #fb923c;
+  --status-high-bg: rgba(251, 146, 60, 0.15);
+  --status-danger: #fca5a5;
+  --status-danger-bg: rgba(252, 165, 165, 0.15);
+  --status-info: #93c5fd;
+  --status-info-bg: rgba(147, 197, 253, 0.14);
+  --status-unknown: #a3a3a3;
+  --status-unknown-bg: rgba(163, 163, 163, 0.14);
+
+  --chart-primary: #eab308;
+  --chart-grid: #404040;
+  --graph-canvas: #141414;
+  --graph-node: #d4d4d4;
+  --graph-edge: #737373;
+  --graph-selected: #eab308;
+  --focus-ring: #eab308;
+  --shadow-elevated: 0 10px 24px -10px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

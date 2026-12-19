@@ -1,0 +1,162 @@
+{
+  "measured_at_utc": "2026-12-16T06:23:29Z",
+  "base_url": "http://127.0.0.1:8000",
+  "warmup_requests_per_endpoint": 2,
+  "measured_requests_per_endpoint": 12,
+  "endpoints": [
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/health/ready",
+      "query": "",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1243.99,
+      "p50_ms": 1339.89,
+      "p95_ms": 1675.66,
+      "max_ms": 1688.01,
+      "mean_ms": 1389.24
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/analytics/summary",
+      "query": "",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1.96,
+      "p50_ms": 2.52,
+      "p95_ms": 4.79,
+      "max_ms": 6.41,
+      "mean_ms": 2.81
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/analytics/trends",
+      "query": "bucket_hours=6",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 2.29,
+      "p50_ms": 2.73,
+      "p95_ms": 3.97,
+      "max_ms": 4.72,
+      "mean_ms": 2.91
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/analytics/risk-distribution",
+      "query": "",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 2.06,
+      "p50_ms": 2.5,
+      "p95_ms": 2.9,
+      "max_ms": 2.92,
+      "mean_ms": 2.54
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/transactions",
+      "query": "page=1&page_size=25",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1949.13,
+      "p50_ms": 2057.69,
+      "p95_ms": 2604.42,
+      "max_ms": 2922.5,
+      "mean_ms": 2142.76
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/accounts",
+      "query": "page=1&page_size=20",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1242.78,
+      "p50_ms": 1349.7,
+      "p95_ms": 1912.64,
+      "max_ms": 2095.94,
+      "mean_ms": 1457.08
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/alerts",
+      "query": "page=1&page_size=20",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1262.74,
+      "p50_ms": 1364.48,
+      "p95_ms": 1449.2,
+      "max_ms": 1450.55,
+      "mean_ms": 1362.31
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/graph/explore",
+      "query": "max_nodes=300&max_edges=600",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 285.91,
+      "p50_ms": 314.48,
+      "p95_ms": 335.01,
+      "max_ms": 345.66,
+      "mean_ms": 313.26
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/ml/experiments/compare",
+      "query": "",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1026.89,
+      "p50_ms": 1273.51,
+      "p95_ms": 2577.97,
+      "max_ms": 2791.43,
+      "mean_ms": 1467.67
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/cases",
+      "query": "page=1&page_size=20",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1242.3,
+      "p50_ms": 1330.76,
+      "p95_ms": 1494.73,
+      "max_ms": 1542.03,
+      "mean_ms": 1357.17
+    },
+    {
+      "method": "GET",
+      "endpoint": "/api/v1/predictions/94b5f8fe-39c8-4bad-9444-8a611ef648a2/explain",
+      "query": "",
+      "samples": 12,
+      "status_codes": [
+        200
+      ],
+      "min_ms": 1536.82,
+      "p50_ms": 1586.88,
+      "p95_ms": 1839.31,
+      "max_ms": 1891.26,
+      "mean_ms": 1636.02
+    }
+  ]
+}

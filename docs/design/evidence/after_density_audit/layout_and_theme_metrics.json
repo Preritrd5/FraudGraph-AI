@@ -1,0 +1,427 @@
+{
+  "executed_at_utc": "2026-12-16T19:03:33.209Z",
+  "dual_theme_audits": [
+    {
+      "route": "/ (unauth light)",
+      "data_theme": "arctic",
+      "data_color_mode": "light",
+      "has_dark_class": false,
+      "root_font_size": "16px",
+      "body_font_size": "14px",
+      "body_bg": "rgb(244, 243, 248)",
+      "body_color": "rgb(48, 45, 59)",
+      "aside_bg": "rgb(255, 255, 255)",
+      "aside_width_px": 248,
+      "brand_header_height_px": 64,
+      "header_bg": "rgb(255, 255, 255)",
+      "global_header_height_px": 64,
+      "nav_item_height_px": 40,
+      "nav_item_font_size": "14px",
+      "nav_link_border_top_width": "0px",
+      "page_title_font_size": "28px",
+      "page_title_font_weight": "700",
+      "card_border_radius": "12px",
+      "card_title_font_size": null,
+      "primary_btn_bg": "rgb(118, 86, 181)",
+      "primary_btn_color": "rgb(255, 255, 255)"
+    },
+    {
+      "route": "/ (auth dark)",
+      "data_theme": "obsidian",
+      "data_color_mode": "dark",
+      "has_dark_class": true,
+      "root_font_size": "16px",
+      "body_font_size": "14px",
+      "body_bg": "rgb(20, 20, 20)",
+      "body_color": "rgb(245, 245, 245)",
+      "aside_bg": "rgb(28, 28, 28)",
+      "aside_width_px": 248,
+      "brand_header_height_px": 64,
+      "header_bg": "rgb(28, 28, 28)",
+      "global_header_height_px": 64,
+      "nav_item_height_px": 40,
+      "nav_item_font_size": "14px",
+      "nav_link_border_top_width": "0px",
+      "page_title_font_size": "28px",
+      "page_title_font_weight": "700",
+      "card_border_radius": "12px",
+      "card_title_font_size": "16px",
+      "primary_btn_bg": "rgb(234, 179, 8)",
+      "primary_btn_color": "rgb(20, 20, 20)",
+      "collapsed_sidebar_width_px": 68
+    },
+    {
+      "route": "/ (auth light)",
+      "data_theme": "arctic",
+      "data_color_mode": "light",
+      "has_dark_class": false,
+      "root_font_size": "16px",
+      "body_font_size": "14px",
+      "body_bg": "rgb(244, 243, 248)",
+      "body_color": "rgb(48, 45, 59)",
+      "aside_bg": "rgb(255, 255, 255)",
+      "aside_width_px": 248,
+      "brand_header_height_px": 64,
+      "header_bg": "rgb(255, 255, 255)",
+      "global_header_height_px": 64,
+      "nav_item_height_px": 40,
+      "nav_item_font_size": "14px",
+      "nav_link_border_top_width": "0px",
+      "page_title_font_size": "28px",
+      "page_title_font_weight": "700",
+      "card_border_radius": "12px",
+      "card_title_font_size": "16px",
+      "primary_btn_bg": "rgb(118, 86, 181)",
+      "primary_btn_color": "rgb(255, 255, 255)"
+    },
+    {
+      "route": "/transactions (light)",
+      "data_theme": "arctic",
+      "data_color_mode": "light",
+      "has_dark_class": false,
+      "root_font_size": "16px",
+      "body_font_size": "14px",
+      "body_bg": "rgb(244, 243, 248)",
+      "body_color": "rgb(48, 45, 59)",
+      "aside_bg": "rgb(255, 255, 255)",
+      "aside_width_px": 248,
+      "brand_header_height_px": 64,
+      "header_bg": "rgb(255, 255, 255)",
+      "global_header_height_px": 64,
+      "nav_item_height_px": 40,
+      "nav_item_font_size": "14px",
+      "nav_link_border_top_width": "0px",
+      "page_title_font_size": "28px",
+      "page_title_font_weight": "700",
+      "card_border_radius": "12px",
+      "card_title_font_size": "16px",
+      "primary_btn_bg": "rgb(118, 86, 181)",
+      "primary_btn_color": "rgb(255, 255, 255)"
+    },
+    {
+      "route": "/transactions (dark)",
+      "data_theme": "obsidian",
+      "data_color_mode": "dark",
+      "has_dark_class": true,
+      "root_font_size": "16px",
+      "body_font_size": "14px",
+      "body_bg": "rgb(20, 20, 20)",
+      "body_color": "rgb(245, 245, 245)",
+      "aside_bg": "rgb(28, 28, 28)",
+      "aside_width_px": 248,
+      "brand_header_height_px": 64,
+      "header_bg": "rgb(28, 28, 28)",
+      "global_header_height_px": 64,
+      "nav_item_height_px": 40,
+      "nav_item_font_size": "14px",
+      "nav_link_border_top_width": "0px",
+      "page_title_font_size": "28px",
+      "page_title_font_weight": "700",
+      "card_border_radius": "12px",
+      "card_title_font_size": "16px",
+      "primary_btn_bg": "rgb(234, 179, 8)",
+      "primary_btn_color": "rgb(20, 20, 20)"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "http_4xx_plus": [],
+  "geometry_and_alignment_checks": [
+    {
+      "route": "/",
+      "viewport": "desktop-1440-light",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/graph",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/accounts",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/alerts",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "mobile-640",
+      "width": 640,
+      "scrollWidth": 640,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "tablet-1024",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "desktop-1440-bp",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "desktop-1536",
+      "width": 1536,
+      "scrollWidth": 1536,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/",
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/transactions",
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/investigations",
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/ml-lab",
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    },
+    {
+      "route": "/settings",
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_interactive_controls": 0
+    }
+  ]
+}

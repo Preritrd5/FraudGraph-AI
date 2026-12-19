@@ -1,0 +1,159 @@
+{
+  "measured_at_utc": "2026-12-16T06:27:04.433Z",
+  "environment_note": "Chromium Headless SwiftShader Software WebGL on Windows",
+  "graph_rendering_benchmarks": [
+    {
+      "requested_cap": 100,
+      "actual_visible": {
+        "nodes": 100,
+        "edges": 76
+      },
+      "navigation_to_interactive_ms": 26019,
+      "webgl_3d_swiftshader": {
+        "frames": 111,
+        "elapsed_sec": 2.204,
+        "fps": 50.4,
+        "p95_frame_ms": 33.4,
+        "used_js_heap_mb": 45.2
+      },
+      "cytoscape_2d": {
+        "frames": 133,
+        "elapsed_sec": 2.212,
+        "fps": 60.1,
+        "p95_frame_ms": 16.7,
+        "used_js_heap_mb": 45.2
+      }
+    },
+    {
+      "requested_cap": 200,
+      "actual_visible": {
+        "nodes": 200,
+        "edges": 176
+      },
+      "navigation_to_interactive_ms": 10455,
+      "webgl_3d_swiftshader": {
+        "frames": 78,
+        "elapsed_sec": 2.21,
+        "fps": 35.3,
+        "p95_frame_ms": 33.4,
+        "used_js_heap_mb": 45.2
+      },
+      "cytoscape_2d": {
+        "frames": 133,
+        "elapsed_sec": 2.207,
+        "fps": 60.3,
+        "p95_frame_ms": 16.7,
+        "used_js_heap_mb": 45.2
+      }
+    },
+    {
+      "requested_cap": 300,
+      "actual_visible": {
+        "nodes": 300,
+        "edges": 275
+      },
+      "navigation_to_interactive_ms": 8334,
+      "webgl_3d_swiftshader": {
+        "frames": 68,
+        "elapsed_sec": 2.211,
+        "fps": 30.8,
+        "p95_frame_ms": 33.4,
+        "used_js_heap_mb": 45.2
+      },
+      "cytoscape_2d": {
+        "frames": 133,
+        "elapsed_sec": 2.211,
+        "fps": 60.2,
+        "p95_frame_ms": 16.7,
+        "used_js_heap_mb": 45.2
+      }
+    }
+  ],
+  "lighthouse_audits": [
+    {
+      "route": "/login",
+      "formFactor": "desktop",
+      "scores": {
+        "performance": 85,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics_ms": {
+        "fcp": 825,
+        "lcp": 825,
+        "tbt": 276,
+        "speed_index": 1763,
+        "cls": 0.0001
+      }
+    },
+    {
+      "route": "/login",
+      "formFactor": "mobile",
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics_ms": {
+        "fcp": 804,
+        "lcp": 804,
+        "tbt": 215,
+        "speed_index": 1835,
+        "cls": 0.0003
+      }
+    },
+    {
+      "route": "/",
+      "formFactor": "desktop",
+      "scores": {
+        "performance": 15,
+        "accessibility": 97,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics_ms": {
+        "fcp": 820,
+        "lcp": 8030,
+        "tbt": 3829,
+        "speed_index": 10422,
+        "cls": 0.4152
+      }
+    },
+    {
+      "route": "/ml-lab",
+      "formFactor": "desktop",
+      "scores": {
+        "performance": 23,
+        "accessibility": 90,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics_ms": {
+        "fcp": 904,
+        "lcp": 4054,
+        "tbt": 2750,
+        "speed_index": 3584,
+        "cls": 0.345
+      }
+    },
+    {
+      "route": "/investigations",
+      "formFactor": "desktop",
+      "scores": {
+        "performance": 29,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "metrics_ms": {
+        "fcp": 1742,
+        "lcp": 3106,
+        "tbt": 859,
+        "speed_index": 3181,
+        "cls": 0.2459
+      }
+    }
+  ]
+}

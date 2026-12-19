@@ -1,0 +1,36 @@
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+*.local
+
+# Python / FastAPI
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/playwright-report/
+frontend/test-results/
+*.tsbuildinfo
+next-env.d.ts
+
+# Data & ML Artifacts (local reproducible workspace)
+data/raw/
+data/processed/
+data/artifacts/
+*.joblib
+*.pkl
+*.parquet
+*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db

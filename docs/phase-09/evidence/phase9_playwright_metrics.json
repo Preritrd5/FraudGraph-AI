@@ -1,0 +1,35 @@
+{
+  "viewport_checks": [
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "label": "tablet",
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "label": "mobile",
+      "overflow": false
+    }
+  ],
+  "graph_mode_switches_and_heap": [
+    {
+      "cycle": 1,
+      "used_js_heap_mb": 77.63
+    },
+    {
+      "cycle": 2,
+      "used_js_heap_mb": 77.63
+    },
+    {
+      "cycle": 3,
+      "used_js_heap_mb": 77.63
+    }
+  ]
+}

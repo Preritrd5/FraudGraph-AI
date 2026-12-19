@@ -1,0 +1,114 @@
+{
+  "measured_at_utc": "2026-12-17T12:45:01.585Z",
+  "navbar_light_hero": {
+    "height": 72,
+    "radius": "3.35544e+07px",
+    "top": 24,
+    "bg": "rgb(255, 255, 255)",
+    "border_color": "rgb(139, 132, 152)",
+    "border_width": "1px",
+    "box_shadow": "rgb(139, 132, 152) 0px 0px 0px 0.75px inset, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.14) 0px 6px 18px -10px",
+    "component_border_width_token": "1.75px",
+    "component_border_color_token": "#8b8498",
+    "toggle_radius": "3.35544e+07px",
+    "cta_radius": "3.35544e+07px"
+  },
+  "performance": {
+    "fcp_ms": 1368,
+    "lcp_ms": 3880,
+    "cls": 0,
+    "dom_content_loaded_ms": 82,
+    "load_ms": 305,
+    "ttfb_ms": 19,
+    "light_body_bg": "rgb(244, 243, 248)",
+    "hero_h1_font_size": "68px"
+  },
+  "responsive_checks": [
+    {
+      "viewport": "desktop-1920",
+      "width": 1920,
+      "scrollWidth": 1920,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "desktop-1536",
+      "width": 1536,
+      "scrollWidth": 1536,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "laptop-1366x768",
+      "width": 1366,
+      "scrollWidth": 1366,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "desktop-1280",
+      "width": 1280,
+      "scrollWidth": 1280,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "tablet-1024",
+      "width": 1024,
+      "scrollWidth": 1024,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "tablet-768",
+      "width": 768,
+      "scrollWidth": 768,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "mobile-640",
+      "width": 640,
+      "scrollWidth": 640,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "mobile-480",
+      "width": 480,
+      "scrollWidth": 480,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "mobile-390",
+      "width": 390,
+      "scrollWidth": 390,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "mobile-360",
+      "width": 360,
+      "scrollWidth": 360,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    },
+    {
+      "viewport": "mobile-320",
+      "width": 320,
+      "scrollWidth": 320,
+      "horizontal_overflow": false,
+      "overlapping_controls": 0
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

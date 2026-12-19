@@ -1,0 +1,236 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --font-heading: var(--font-heading), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+  --breakpoint-xs: 30rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border-primary);
+  }
+}
+
+html {
+  font-size: 16px;
+  scroll-padding-top: 112px;
+}
+
+body {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+html,
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-body), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-interactive) transparent;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.tabular-nums,
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Standardized subtle 6px scrollbars across overflow regions */
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border-interactive);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--text-muted);
+}
+
+/* Global Smooth Loading Animations & Reduced Motion Fallbacks */
+@keyframes fg-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fg-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes fg-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+.fg-spinner {
+  animation: fg-spin 850ms linear infinite;
+}
+
+.fg-skeleton-shimmer {
+  background-color: var(--skeleton-bg);
+  background-image: linear-gradient(
+    90deg,
+    var(--skeleton-bg) 0%,
+    var(--skeleton-highlight) 50%,
+    var(--skeleton-bg) 100%
+  );
+  background-size: 200% 100%;
+  animation: fg-shimmer 1.65s ease-in-out infinite;
+}
+
+.fg-progress-indeterminate {
+  width: 35%;
+  animation: fg-indeterminate 1.4s ease-in-out infinite;
+}
+
+[data-reduced-motion="true"] .fg-spinner {
+  animation-duration: 2.4s;
+}
+
+[data-reduced-motion="true"] .fg-skeleton-shimmer {
+  animation: none;
+  background-image: none;
+  background-color: var(--skeleton-bg);
+}
+
+[data-reduced-motion="true"] .fg-progress-indeterminate {
+  animation: none;
+  width: 100%;
+  transform: none;
+  opacity: 0.72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fg-spinner {
+    animation-duration: 2.4s;
+  }
+  .fg-skeleton-shimmer {
+    animation: none;
+    background-image: none;
+    background-color: var(--skeleton-bg);
+  }
+  .fg-progress-indeterminate {
+    animation: none;
+    width: 100%;
+    transform: none;
+    opacity: 0.72;
+  }
+}
+
+/* Light Theme Stronger Outer Borders (#8B8498, 1.75px solid) — Dark Theme strictly untouched */
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) :is(
+  .border.border-\[var\(--border-primary\)\],
+  .border.border-\[var\(--border-interactive\)\],
+  .border.border-\[var\(--border-canvas\)\]
+) {
+  border-style: solid;
+  border-width: var(--component-border-width);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) :is(
+  .border.border-\[var\(--border-primary\)\],
+  .border.border-\[var\(--border-interactive\)\],
+  .border.border-\[var\(--border-canvas\)\]
+):not(:focus):not(:focus-visible):not(:focus-within) {
+  --tw-inset-shadow: inset 0 0 0 0.75px var(--component-border-color);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow, 0 0 #0000), var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow, 0 0 #0000);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) :is(
+  .border.border-\[var\(--status-danger\)\],
+  .border.border-\[var\(--status-positive\)\]
+) {
+  border-style: solid;
+  border-width: var(--component-border-width);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) aside.border-r.border-\[var\(--border-primary\)\] {
+  border-right-style: solid;
+  border-right-width: var(--component-border-width);
+  box-shadow: inset -0.75px 0 0 0 var(--component-border-color);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) footer.border-t.border-\[var\(--border-primary\)\] {
+  border-top-style: solid;
+  border-top-width: var(--component-border-width);
+  box-shadow: inset 0 0.75px 0 0 var(--component-border-color);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) [role="dialog"].border-l.border-\[var\(--border-primary\)\] {
+  border-left-style: solid;
+  border-left-width: var(--component-border-width);
+  --tw-inset-shadow: inset 0.75px 0 0 0 var(--component-border-color);
+  box-shadow: var(--tw-inset-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+:is(
+  html[data-theme="arctic"],
+  html[data-theme="light"],
+  html:not(.dark):not([data-theme="obsidian"]):not([data-theme="dark"])
+) [role="dialog"].border-r.border-\[var\(--border-primary\)\] {
+  border-right-style: solid;
+  border-right-width: var(--component-border-width);
+  --tw-inset-shadow: inset -0.75px 0 0 0 var(--component-border-color);
+  box-shadow: var(--tw-inset-shadow), var(--tw-shadow, 0 0 #0000);
+}
